@@ -207,19 +207,5 @@ The dashboard presents the following performance indicators:
 
 
 
-## 📁 Project Files
-
-- `Shastho_Care_Hospital_Dashboard.xlsm` – Interactive Excel dashboard and DAX-based analysis.
-- `images/hospital-dashboard.png` – Dashboard preview.
-
-
-
-## 📚 Dataset Source
-
-**Dataset:** Hospital Admissions and Treatment Records.
-
-**Source:** [Add the original dataset source link here.]
-
-
 
 **Project Type:** Healthcare Analytics | Financial Analysis | Dashboard Development | Data Analytics
