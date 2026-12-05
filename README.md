@@ -1,5 +1,5 @@
 
-# 🏥 Shastho Care Hospital Dashboard
+# Shastho Care Hospital Dashboard
 
 ### Healthcare Performance and Patient Insights | 2024–2025
 
@@ -7,7 +7,7 @@ An interactive Excel dashboard developed to analyze hospital admissions, disease
 
 
 
-## 📌 Project Overview
+## Project Overview
 
 This project focuses on analyzing hospital admission data from 2024 to 2025 to understand healthcare performance and patient-related trends across different regions and disease categories.
 
@@ -17,7 +17,7 @@ The dashboard combines healthcare indicators with financial performance metrics 
 
 
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
 - Microsoft Excel
 - Power Pivot
@@ -29,7 +29,7 @@ The dashboard combines healthcare indicators with financial performance metrics 
 
 
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Analyze hospital admission patterns across different diseases and regions.
 - Examine monthly admission trends.
@@ -40,7 +40,7 @@ The dashboard combines healthcare indicators with financial performance metrics 
 
 
 
-## 🧮 Data Model & DAX Calculations
+## Data Model & DAX Calculations
 
 Used Power Pivot and DAX to create calculated measures for healthcare and financial performance analysis.
 
@@ -127,7 +127,7 @@ Calculates profitability as a percentage of revenue.
 
 
 
-## 📊 Key Performance Indicators (KPIs)
+## Key Performance Indicators (KPIs)
 
 The dashboard presents the following performance indicators:
 
@@ -144,7 +144,7 @@ The dashboard presents the following performance indicators:
 
 
 
-## 📈 Dashboard Features & Analysis
+## Dashboard Features & Analysis
 
 ### 1. Healthcare Overview
 
@@ -178,7 +178,7 @@ The dashboard presents the following performance indicators:
 
 
 
-## 🔍 Key Findings
+## Key Findings
 
 - Recorded a total of 3,479 hospital admissions during 2024–2025.
 - Dengue accounted for the highest number of admissions, with 840 cases.
@@ -189,7 +189,7 @@ The dashboard presents the following performance indicators:
 
 
 
-## ⚙️ Interactivity & Automation
+## Interactivity & Automation
 
 - Used slicers to filter the dashboard by region, disease category, and year.
 - Developed DAX measures to calculate dynamic healthcare and financial KPIs.
@@ -197,7 +197,7 @@ The dashboard presents the following performance indicators:
 
 
 
-## 🚀 How to Use the Dashboard
+## How to Use the Dashboard
 
 1. Download the Excel workbook from this repository.
 2. Open it using Microsoft Excel Desktop.
