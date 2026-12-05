@@ -205,7 +205,3 @@ The dashboard presents the following performance indicators:
 4. Use the slicers to explore data by region, disease category, and year.
 5. Analyze the KPI cards and visualizations to understand healthcare and financial performance.
 
-
-
-
-**Project Type:** Healthcare Analytics | Financial Analysis | Dashboard Development | Data Analytics
